@@ -2,7 +2,7 @@
 
 ## Introduction
 
-We are committed to protecting your privacy and handling your personal data in an open and transparent manner. This Privacy Policy explains how we collect, use, and share your personal data when you use our website [insert website name and link] (the "Site"). Please read this Privacy Policy carefully to understand our practices regarding your personal data.
+We are committed to protecting your privacy and handling your personal data in an open and transparent manner. This Privacy Policy explains how we collect, use, and share your personal data when you use our website MyWebClass.org. Please read this Privacy Policy carefully to understand our practices regarding your personal data.
 
 ## Personal Data We Collect
 
