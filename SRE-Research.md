@@ -25,3 +25,46 @@ Security: Implementing measures to protect your website and data, such as SSL ce
 Documentation: Maintaining up-to-date documentation of your website's architecture, configuration, and processes to ensure that they can be easily understood and updated by others.
 
 By implementing these fundamentals, you can improve the reliability, availability, and performance of your website, and ensure that it is able to meet the needs of its users.
+
+# Potential SRE Tests (Depending on Website Features)
+
+Build and deployment automation tests
+Build verification tests
+Integration tests
+Unit tests
+Functional tests
+Regression tests
+Acceptance tests
+End-to-end tests
+Performance tests
+Load tests
+Stress tests
+Security tests
+Vulnerability scans
+Penetration testing
+API tests
+UI tests
+Accessibility tests
+Usability tests
+Compatibility tests
+Configuration tests
+Disaster recovery tests
+Backup and restore tests
+Failover tests
+Capacity planning tests
+Scalability tests
+Reliability tests
+Availability tests
+Monitoring tests
+Logging tests
+Alerting tests
+Incident response tests
+Rollback tests
+Roll-forward tests
+Blue-green deployment tests
+Canary deployment tests
+A/B testing
+Continuous integration tests
+Continuous delivery tests
+Continuous deployment tests
+Post-deployment tests
